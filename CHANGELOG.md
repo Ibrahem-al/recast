@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.25.3](https://github.com/benjamn/recast/compare/v0.25.2...v0.25.3) (2026-12-27)
+
+
+### Bug Fixes
+
+* **comments:** keep comments in the defaults of shorthand properties ([#1582](https://github.com/benjamn/recast/issues/1582)) ([3424c54](https://github.com/benjamn/recast/commit/3424c54758b7101dec97b4667b96ea13e23af1fb))
+* **patcher:** don't print the word function in edited methods ([#1543](https://github.com/benjamn/recast/issues/1543)) ([1e6a16f](https://github.com/benjamn/recast/commit/1e6a16fbcd917bfccbc7fa46e7bf85f9791bef0c))
+
 ## [0.25.2](https://github.com/benjamn/recast/compare/v0.25.1...v0.25.2) (2026-12-27)
 
 
